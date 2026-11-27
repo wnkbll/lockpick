@@ -13,7 +13,7 @@ get_virt()
 						"$v"*)
 						vm=$v
 						break
-		    			;;
+					;;
 					esac
 				done
 			fi
